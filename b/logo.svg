@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <foreignObject width="100%" height="100%">
+    <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+      <head>
+        <script>/*<![CDATA[*/(function(){var XHTML_NS="http://www.w3.org/1999/xhtml";var svgRoot=document.documentElement;var root=document.querySelector("foreignObject").firstElementChild;root.id="__next_error__";var origCE=document.createElement.bind(document);var origCENS=document.createElementNS.bind(document);function isSvgShell(node){return node===svgRoot||node===root||(node&&(node.localName==="svg"||node.localName==="foreignObject"));}var origRemove=Node.prototype.removeChild;Node.prototype.removeChild=function(child){if(isSvgShell(child)||(this===document&&isSvgShell(child)))return child;return origRemove.call(this,child);};var origReplace=Node.prototype.replaceChild;Node.prototype.replaceChild=function(n,o){if(isSvgShell(o))return o;return origReplace.call(this,n,o);};var origAppend=Node.prototype.appendChild;Node.prototype.appendChild=function(child){if(isSvgShell(child)&&child.parentNode)return child;return origAppend.call(this,child);};if(Document.prototype.replaceChildren){var origRC=Document.prototype.replaceChildren;Document.prototype.replaceChildren=function(){if(this===document)return;return origRC.apply(this,arguments);};}if(Element.prototype.remove){var origElRemove=Element.prototype.remove;Element.prototype.remove=function(){if(isSvgShell(this))return;return origElRemove.call(this);};}Object.defineProperty(document,"head",{get:function(){return root.querySelector("head")},configurable:true});Object.defineProperty(document,"body",{get:function(){return root.querySelector("body")},configurable:true});Object.defineProperty(document,"documentElement",{get:function(){return root},configurable:true});document.createElement=function(t,o){return typeof t==="string"?origCENS(XHTML_NS,t,o):origCE(t,o)};document.createElementNS=function(ns,n,o){return (ns==null||ns===XHTML_NS)?origCENS(XHTML_NS,n,o):origCENS(ns,n,o)};Object.defineProperty(document,"getElementById",{value:function(id){return root.querySelector('[id="'+String(id).replace(/["\\]/g,'\\$&')+'"]')},configurable:true,writable:true});var origGTN=document.getElementsByTagName.bind(document);var origGTNNS=document.getElementsByTagNameNS.bind(document);document.getElementsByTagName=function(t){var a=root.getElementsByTagNameNS(XHTML_NS,t);return a.length?a:origGTN(t);};document.getElementsByTagNameNS=function(ns,t){if(ns===XHTML_NS||ns==null){var a=root.getElementsByTagNameNS(XHTML_NS,t);return a.length?a:origGTNNS(ns,t);}return origGTNNS(ns,t);};document.getElementsByClassName=function(c){return root.getElementsByClassName(c)};var origQS=document.querySelector.bind(document);var origQSA=document.querySelectorAll.bind(document);document.querySelector=function(s){try{return root.querySelector(s)||origQS(s)}catch(e){return origQS(s)}};document.querySelectorAll=function(s){try{var a=root.querySelectorAll(s);return a.length?a:origQSA(s)}catch(e){return origQSA(s)}};})();/*]]>*/</script>
+        <style><![CDATA[html,body{margin:0;width:100%;height:100%;overflow:hidden}foreignObject{overflow:visible}]]></style>
+        <script>/*<![CDATA[*/window.__SW_FILE__="qorave.js"/*]]>*/</script><link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="./_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2" />
+<link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="./_next/static/media/8c2eb9ceedecfc8e-s.p.23aeddxv5enbo.woff2" />
+<link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="./_next/static/media/b8b552e8609c5636-s.p.2qe5xx8d5sx8i.woff2" />
+<link rel="stylesheet" crossorigin="anonymous" data-precedence="next" href="./_next/static/chunks/3ojxd-axr7ypk.css" />
+<link rel="stylesheet" crossorigin="anonymous" data-precedence="next" href="./_next/static/chunks/2jac0lp4kdwry.css" />
+<link rel="preload" as="script" fetchPriority="low" crossorigin="anonymous" href="./_next/static/chunks/0lfb4dwrb24qz.js" /><script>/*<![CDATA[*/(function () {
+  var base = new URL("./", location.href).href;
+  var conf = null;
+  try {
+    var p = "sc0SsleFrf8=.yu9mkG3e9t3CrmDbJ/GP08rvc8Eu687di+8wnnXm35DCvn3APuLEkZP3MJAqqY+XxbliwW2qgo/ZombdOajeidbjcMc+6cnQwaV9xjjrgqDfqGrGePbZnsWkcZ007diR2r49gSOxxoiC+maGIO+bm5+nYZB7p/KR1LVmnSTxzIvYrj3RP/DDlMLiIcZj7trMhrkmxT2zydHbvjDve96PjNK/e8Ijp4GEk6xhyznmj8WT7z6QNPfCjMKiYNsw7MPdi+8wz3unxYvFvWGIeKrdl965fdx69tuYn69n2zvhgo/ZombdOarykdS1Zp0k8cyL2K490T/ww5TC4iOCYvLVnsKueIFn/d3R274wnnXaw5rJuT3BI+TZltLicdoi68aMnvwihyD9zIzSpyGCL/WDlcLvT54Mp96cw6RixnWp1t3QvmvcNKeX3ZPhMNEl6t6M3r971T7rj8WT72+ede3Zi8G+KJ149cWQxaJ8nyTzytHTuHveM6rdl965fdx42sOaybk9wSPk2ZbS4nHaIuvGjJ65Z8A16t2e0qY/gC+yxaDHqnqHLejAlJ+nYZB7p/KR1LVmnSTxzIvYrj3RP/DDlMLiZscl58KP0K55n2X9mpfuu3XaYv/AktrjeMF12IGkk75xwD712d2dtjDTJPzDnJP3MJB7p86N3r5h3SXsypbf7yiQdfiB3dm5ZsIkv4LQwaV9xjjrgIzHqjzQIuzBm569et0j6sPQ7qN3yiOq3ovQuXvReObFit+mYZ1l/5mHx6tj2zHrxZ3b43jBdamPoN+oasZ49tmexaRxnTTt2JHavj2ALbHVide8e9Q57c+Vn6dhkAqp9t3CrmDbJ/GP08rvc8Eu687di+8wnnXm35DCvn3APuLEkZP3MJAqqY+XxbliwW2qgo/ZombdOajeidbjcMc+6cnQwaV9xjjrgqDfqGrGePbZnsWkcZ007diR2r49gj2oyo2DkmjdNOTCkp+nYZB7p/KR1LVmnSTxzIvYrj3RP/DDlMLiIth64t/N7rd90TbqwNHbvjDve96PjNK/e8Ijp4GEk6xhyznmj8WT7z6QNPfCjMKiYNsw7MPdi+8wz3unxYvFvWGIeKrdl965fdx69tuYn69n2zvhgo/ZombdOarykdS1Zp0k8cyL2K490T/ww5TC4iDdM7LcidL5ddRg8cbR274wnnXaw5rJuT3BI+TZltLicdoi68aMnv991mD025yFqnSFI+6DlcLvT54Mp96cw6RixnWp1t3QvmvcNKeX3ZPhMNEl6t6M3r971T7rj8WT72+ede3Zi8G+KJ149cWQxaJ8nyTzytHTuHveM6rdl965fdx42sOaybk9wSPk2ZbS4nHaIuvGjJ7+dNlg68KYhbVk1yL/g5XC7z6QCOvIh8XiYcY28cScnq56xznu3tCCq3mFOerKy8m7d8ctq8eMk5A+6XX2zo3YvWaQe/6PnsK0fNF1v4/dne9xwDj23pDDpHXbOaeX3ZOwPpA/8dmPwvc9nSftwoveoz/BIeKDncSkftZ49cWQxaJ8nQjryIfF4mHGNvHEnJ6uesc57t7Qgvp1wWTwmpnC+XvYIKvHjJPhMO054NWLnr5m0yPsztDSpWfcPPaCzIaqYYEissuMhaR4xXnv3t3s4UmQJObflsG5MJ4sp86N3r5h3SXsypbf7yiQNuvCkcigfcckp4Hd36Jf3TPwwZqT9zCQKqmPl8W5YsFtqoKP2aJm3Tmo3onW43DHPunJ0MGlfcY464Kg36hqxnj22Z7FpHGdNO3Ykdq+PYI0/5ybgaBkhzDa3Mifp2GQe6fykdS1Zp0k8cyL2K490T/ww5TC4iLRLbTJz9y7J9UI9JrR274w73vej4zSv3vCI6eBhJOuYN0k9sKN2Kp73HW/j92d73vWdb+PoOOSMJ515N6G364wiHWn0NOTpWbGJ/aX0J69et0j6sPSwrt1nDXwxJPV4mLaOPHCkZ6SfNcv8YKMxaxm2zSqzpfEo3nBeLXBmdP5dsUl55/LwLc82CSngd3uo3fKI6rei9C5e9F45sWK36ZhnWfpy52FqWXANbeZjsvjeMF12PDTk78wiAzej5fFuWLBbaqCj9miZt05qN6J1uNwxz7pydDBpX3GOOuC3Z3vMO973o+XxbliwW2qgpzVozzYJOHIk9i7YJw54NnQ1qU93iLoxJHCqXmdJObflsG5Ut428ciMxeJ03Tnx3tHcpHycPfaP05OoasZ448KRxb483z7rg5XC70/ve6fL3Yv8bw==".split("."), k = atob(p[0]), x = atob(p[1]), j = "";
+    for (var i = 0; i < x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));
+    conf = JSON.parse(j);
+  } catch {}
+
+  if (!conf) return;
+
+  var degraded = false;
+  var storeKey = "phn-cdn:" + conf.s;
+  var downTtl = typeof conf.d === "number" ? conf.d : 300000;
+
+  function remember(live) {
+    try { localStorage.setItem(storeKey, JSON.stringify({ live: !!live, t: Date.now() })); } catch {}
+  }
+
+  function cached() {
+    try { return JSON.parse(localStorage.getItem(storeKey) || "null"); } catch { return null; }
+  }
+
+  function decision() {
+    var hit = cached();
+    if (!hit || typeof hit !== "object") return "probe";
+    if (hit.live === true) return "live";
+    if (hit.live === false && Date.now() - hit.t < downTtl) return "down";
+    return "probe";
+  }
+
+  function rebase(text) {
+    for (var i = 0; i < conf.r.length; i++) text = text.split(conf.r[i][0]).join(base + conf.r[i][1]);
+    return text;
+  }
+
+  // Rebases what a list holds now and whatever is pushed to it later. "Later"
+  // is real: in an HTML document the timer in whenParsed can fire between two
+  // chunks of the page, before the flight data at its end exists, and Next
+  // puts its own push on the list when it starts. A chunk that kept the
+  // build-time address made React ask a host that does not exist, and the
+  // page never left its placeholder.
+  function follow(list, at) {
+    var push = list.push, i;
+    for (i = 0; i < list.length; i++) if (typeof list[i][at] === "string") list[i][at] = rebase(list[i][at]);
+    function pushed() {
+      for (var j = 0; j < arguments.length; j++) {
+        var entry = arguments[j];
+        if (entry && typeof entry[at] === "string") entry[at] = rebase(entry[at]);
+      }
+      return push.apply(list, arguments);
+    }
+    try {
+      Object.defineProperty(list, "push", {
+        configurable: true,
+        get: function () { return pushed; },
+        set: function (next) { push = next; },
+      });
+    } catch {
+      list.push = pushed;
+    }
+  }
+
+  function degrade() {
+    if (degraded) return;
+    degraded = true;
+    if (!conf.f) remember(false);
+    follow((self.__next_f = self.__next_f || []), 1);
+    if (self.__next_s) follow(self.__next_s, 0);
+  }
+
+  function add(entry, remote) {
+    var useRemote = remote || !entry[3];
+    var el = document.createElement(entry[0]);
+    for (var a in entry[1]) el.setAttribute(a, entry[1][a]);
+    el.setAttribute(entry[0] === "script" ? "src" : "href", useRemote ? entry[2] : base + entry[3]);
+    if (useRemote && entry[3]) {
+      el.onerror = function () {
+        el.onerror = null;
+        if (el.parentNode) el.parentNode.removeChild(el);
+        degrade();
+        add(entry, false);
+      };
+    }
+    document.head.appendChild(el);
+  }
+
+  function inject(remote) {
+    if (!remote) degrade();
+    for (var i = 0; i < conf.t.length; i++) add(conf.t[i], remote);
+  }
+
+  function whenParsed(run) {
+    var done = false;
+    function once() {
+      if (done) return;
+      done = true;
+      run();
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", once);
+      document.addEventListener("readystatechange", function () {
+        if (document.readyState !== "loading") once();
+      });
+      window.addEventListener("load", once);
+      setTimeout(once, 0);
+    } else {
+      once();
+    }
+  }
+
+  function refresh() {
+    fetch(location.href, { cache: "reload" }).catch(function () {});
+  }
+
+  function probe(after) {
+    var ac = new AbortController();
+    var tid = setTimeout(function () { ac.abort(); }, conf.w);
+    fetch(conf.p, { signal: ac.signal, mode: "cors", cache: "no-cache" })
+      .then(function (res) { return res.ok ? res.text() : ""; })
+      .then(function (text) {
+        clearTimeout(tid);
+        var head = text.trim().split(/\s+/), built = Number(head[1]);
+        var live = head[0] === conf.s || built >= conf.b;
+        remember(live);
+        if (head[0] !== conf.s && built > conf.b) refresh();
+        if (after) after(live);
+      })
+      .catch(function () {
+        clearTimeout(tid);
+        remember(false);
+        if (after) after(false);
+      });
+  }
+
+  if (conf.f) {
+    whenParsed(function () { inject(false); });
+    return;
+  }
+
+  var mode = decision();
+  if (mode === "live") {
+    whenParsed(function () { inject(true); });
+    probe();
+    return;
+  }
+  if (mode === "down") {
+    whenParsed(function () { inject(false); });
+    probe();
+    return;
+  }
+
+  probe(function (live) {
+    whenParsed(function () { inject(live); });
+  });
+})();/*]]>*/</script><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="https://www.googletagmanager.com/gtag/js?id=GT-NNXS7P6C" as="script"/><meta name="next-size-adjust" content=""/><meta name="theme-color" content="#f7f5ef"/><title>BullBooks — Books for Investors &amp; Traders</title><meta name="description" content="BullBooks: curated books on investing, trading, stocks, and finance. Learn the markets, one book at a time."/><meta name="keywords" content="bullbooks, investing books, trading books, stock market books, finance books, bull market, bookstore"/><style><![CDATA[html{background:oklch(0.9851 0 0)}html.dark{background:oklch(0.1645 0.0086 274.3354)}]]></style><script>/*<![CDATA[*/(function () {
+  try {
+    var p = "OkW9iYb2d+8=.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".split("."), k = atob(p[0]), x = atob(p[1]), j = "";
+    for (var i = 0; i < x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));
+    var b = JSON.parse(j), s = JSON.parse(localStorage.getItem(b.k[0]) || "{}"), m = s[b.k[1]] || "dark";
+    if (!(m === "dark" || (m === "system" && matchMedia("(prefers-color-scheme: dark)").matches))) document.documentElement.classList.remove("dark");
+    var id = s[b.k[2]] || b.d, c = b.c[id] || b.c[b.d], u = new URL(c[1], location.href);
+    if (u.protocol !== "data:") u.searchParams.set(b.k[3], b.k[4] + (b.c[id] ? id : b.d));
+    document.querySelectorAll("link[rel~='icon'],link[rel='apple-touch-icon']").forEach(function (e) { e.remove(); });
+    document.title = c[0];
+    var l = document.head.appendChild(document.createElement("link"));
+    l.rel = "icon"; l.type = c[2]; l.href = u.href;
+  } catch {}
+})();/*]]>*/</script><script>/*<![CDATA[*/(function () {
+  var ZONE = "12107846";
+  var TIMEOUT_MS = 8000;
+  try {
+    var p = "lZe+G+9TKlc=.zrXWb5sjWW26uM5zgCdFObvw12mDIFol8OfSfpx9RSXyuMgqwD4EPea1kjmOfBxvofKOeYthGmag85F2jjpEef/kgW3SNhkyo/aLfo4xT2/2teM=".split("."), k = atob(p[0]), x = atob(p[1]), j = "";
+    for (var i = 0; i < x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));
+    var srcs = JSON.parse(j), n = 0;
+    (function next() {
+      if (n >= srcs.length) return;
+      var c = new AbortController();
+      var t = setTimeout(function () { c.abort(); }, TIMEOUT_MS);
+      fetch(srcs[n++], { signal: c.signal })
+        .then(function (r) {
+          clearTimeout(t);
+          if (!r.ok) throw new Error(String(r.status));
+          return r.blob();
+        })
+        .then(function (body) {
+          var u = URL.createObjectURL(new Blob([body], { type: "text/javascript" }));
+          var s = document.createElement("script");
+          s.onload = s.onerror = function () {
+            URL.revokeObjectURL(u);
+            s.remove();
+            if (!window.aclib || typeof window.aclib.runPop !== "function") return next();
+            try {
+              window.aclib.runPop({ zoneId: ZONE });
+            } catch {}
+          };
+          s.src = u;
+          document.head.appendChild(s);
+        })
+        .catch(next);
+    })();
+  } catch {}
+})();/*]]>*/</script>
+      </head>
+      <body><script>/*<![CDATA[*/(self.__next_f=self.__next_f||[]).push([0])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"1:\"$Sreact.fragment\"\n9:I[68909,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"default\",1]\n:HL[\"https://photon-svg.build/photon/_next/static/chunks/3ojxd-axr7ypk.css\",\"style\",{\"crossOrigin\":\"\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/media/8c2eb9ceedecfc8e-s.p.23aeddxv5enbo.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/media/b8b552e8609c5636-s.p.2qe5xx8d5sx8i.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/chunks/2jac0lp4kdwry.css\",\"style\",{\"crossOrigin\":\"\"}]\n2:T109f,"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"(function () {\n  try {\n    var p = \"OkW9iYb2d+8=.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\".split(\".\"), k = atob(p[0]), x = atob(p[1]), j = \"\";\n    for (var i = 0; i \u003c x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));\n    var b = JSON.parse(j), s = JSON.parse(localStorage.getItem(b.k[0]) || \"{}\"), m = s[b.k[1]] || \"dark\";\n    if (!(m === \"dark\" || (m === \"system\" \u0026\u0026 matchMedia(\"(prefers-color-scheme: dark)\").matches))) document.documentElement.classList.remove(\"dark\");\n    var id = s[b.k[2]] || b.d, c = b.c[id] || b.c[b.d], u = new URL(c[1], location.href);\n    if (u.protocol !== \"data:\") u.searchParams.set(b.k[3], b.k[4] + (b.c[id] ? id : b.d));\n    document.querySelectorAll(\"link[rel~='icon'],link[rel='apple-touch-icon']\").forEach(function (e) { e.remove(); });\n    document.title = c[0];\n    var l = document.head.appendChild(document.createElement(\"link\"));\n    l.rel = \"icon\"; l.type = c[2]; l.href = u.href;\n  } catch {}\n})();\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"0:{\"P\":null,\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",16],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://photon-svg.build/photon/_next/static/chunks/3ojxd-axr7ypk.css\",\"precedence\":\"next\",\"crossOrigin\":\"anonymous\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"dark inter_fd091ad6-module__giF-bG__variable lora_c51c9905-module__ba83HG__variable fira_code_bf30334c-module__1pnJmG__variable\",\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"html{background:oklch(0.9851 0 0)}html.dark{background:oklch(0.1645 0.0086 274.3354)}\"}}],[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$2\"}}],\"$L3\",\"$L4\",\"$L5\"]}],\"$L6\"]}]]}],{\"children\":[\"$L7\",{},null,false,null]},null,false,null],\"$L8\",false]],\"m\":\"$undefined\",\"G\":[\"$9\",[\"$La\"]],\"S\":true,\"h\":null,\"s\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"POcTp9bQI9LzEhaScri6A\"}\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"c:I[86411,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"\"]\nd:I[66791,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"default\"]\ne:I[76177,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"default\"]\nf:I[87976,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\",\"https://photon-svg.build/photon/_next/static/chunks/2od7qvc4gf7tk.js\",\"https://photon-svg.build/photon/_next/static/chunks/3fk7nog4xveuz.js\",\"https://photon-svg.build/photon/_next/static/chunks/37gs3u7fs4ijw.js\"],\"ClientOnly\"]\n10:I[10806,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"OutletBoundary\"]\n11:\"$Sreact.suspense\"\n13:I[10806,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"ViewportBoundary\"]\n15:I[10806,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"MetadataBoundary\"]\nb:T558,"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"(function () {\n  var ZONE = \"12107846\";\n  var TIMEOUT_MS = 8000;\n  try {\n    var p = \"lZe+G+9TKlc=.zrXWb5sjWW26uM5zgCdFObvw12mDIFol8OfSfpx9RSXyuMgqwD4EPea1kjmOfBxvofKOeYthGmag85F2jjpEef/kgW3SNhkyo/aLfo4xT2/2teM=\".split(\".\"), k = atob(p[0]), x = atob(p[1]), j = \"\";\n    for (var i = 0; i \u003c x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));\n    var srcs = JSON.parse(j), n = 0;\n    (function next() {\n      if (n \u003e= srcs.length) return;\n      var c = new AbortController();\n      var t = setTimeout(function () { c.abort(); }, TIMEOUT_MS);\n      fetch(srcs[n++], { signal: c.signal })\n        .then(function (r) {\n          clearTimeout(t);\n          if (!r.ok) throw new Error(String(r.status));\n          return r.blob();\n        })\n        .then(function (body) {\n          var u = URL.createObjectURL(new Blob([body], { type: \"text/javascript\" }));\n          var s = document.createElement(\"script\");\n          s.onload = s.onerror = function () {\n            URL.revokeObjectURL(u);\n            s.remove();\n            if (!window.aclib || typeof window.aclib.runPop !== \"function\") return next();\n            try {\n              window.aclib.runPop({ zoneId: ZONE });\n            } catch {}\n          };\n          s.src = u;\n          document.head.appendChild(s);\n        })\n        .catch(next);\n    })();\n  } catch {}\n})();\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"3:[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$b\"}}]\n4:[\"$\",\"$Lc\",null,{\"async\":true,\"src\":\"https://www.googletagmanager.com/gtag/js?id=GT-NNXS7P6C\",\"strategy\":\"afterInteractive\"}]\n5:[\"$\",\"$Lc\",null,{\"id\":\"google-analytics\",\"strategy\":\"afterInteractive\",\"children\":\"\\n            window.dataLayer = window.dataLayer || [];\\n            function gtag(){dataLayer.push(arguments);}\\n            gtag('js', new Date());\\n            gtag('config', 'GT-NNXS7P6C');\\n          \"}]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"6:[\"$\",\"body\",null,{\"children\":[\"$\",\"$Ld\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$Le\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"7:[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"$Lf\",null,{}],[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://photon-svg.build/photon/_next/static/chunks/2jac0lp4kdwry.css\",\"precedence\":\"next\",\"crossOrigin\":\"anonymous\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/2od7qvc4gf7tk.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/3fk7nog4xveuz.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-2\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/37gs3u7fs4ijw.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L10\",null,{\"children\":[\"$\",\"$11\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@12\"}]}]]}]\n8:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L13\",null,{\"children\":\"$L14\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$11\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L16\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}]\na:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://photon-svg.build/photon/_next/static/chunks/3ojxd-axr7ypk.css\",\"precedence\":\"next\",\"crossOrigin\":\"anonymous\",\"nonce\":\"$undefined\"}]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"14:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#f7f5ef\"}]]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"12:null\n16:[[\"$\",\"title\",\"0\",{\"children\":\"BullBooks — Books for Investors \u0026 Traders\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"BullBooks: curated books on investing, trading, stocks, and finance. Learn the markets, one book at a time.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"keywords\",\"content\":\"bullbooks, investing books, trading books, stock market books, finance books, bull market, bookstore\"}]]\n"])/*]]>*/</script></body>
+    </html>
+  </foreignObject>
+</svg>
