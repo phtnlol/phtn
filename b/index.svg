@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <foreignObject width="100%" height="100%">
+    <html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+      <head>
+        <script>/*<![CDATA[*/(function(){var XHTML_NS="http://www.w3.org/1999/xhtml";var svgRoot=document.documentElement;var root=document.querySelector("foreignObject").firstElementChild;root.id="__next_error__";var origCE=document.createElement.bind(document);var origCENS=document.createElementNS.bind(document);function isSvgShell(node){return node===svgRoot||node===root||(node&&(node.localName==="svg"||node.localName==="foreignObject"));}var origRemove=Node.prototype.removeChild;Node.prototype.removeChild=function(child){if(isSvgShell(child)||(this===document&&isSvgShell(child)))return child;return origRemove.call(this,child);};var origReplace=Node.prototype.replaceChild;Node.prototype.replaceChild=function(n,o){if(isSvgShell(o))return o;return origReplace.call(this,n,o);};var origAppend=Node.prototype.appendChild;Node.prototype.appendChild=function(child){if(isSvgShell(child)&&child.parentNode)return child;return origAppend.call(this,child);};if(Document.prototype.replaceChildren){var origRC=Document.prototype.replaceChildren;Document.prototype.replaceChildren=function(){if(this===document)return;return origRC.apply(this,arguments);};}if(Element.prototype.remove){var origElRemove=Element.prototype.remove;Element.prototype.remove=function(){if(isSvgShell(this))return;return origElRemove.call(this);};}Object.defineProperty(document,"head",{get:function(){return root.querySelector("head")},configurable:true});Object.defineProperty(document,"body",{get:function(){return root.querySelector("body")},configurable:true});Object.defineProperty(document,"documentElement",{get:function(){return root},configurable:true});document.createElement=function(t,o){return typeof t==="string"?origCENS(XHTML_NS,t,o):origCE(t,o)};document.createElementNS=function(ns,n,o){return (ns==null||ns===XHTML_NS)?origCENS(XHTML_NS,n,o):origCENS(ns,n,o)};Object.defineProperty(document,"getElementById",{value:function(id){return root.querySelector('[id="'+String(id).replace(/["\\]/g,'\\$&')+'"]')},configurable:true,writable:true});var origGTN=document.getElementsByTagName.bind(document);var origGTNNS=document.getElementsByTagNameNS.bind(document);document.getElementsByTagName=function(t){var a=root.getElementsByTagNameNS(XHTML_NS,t);return a.length?a:origGTN(t);};document.getElementsByTagNameNS=function(ns,t){if(ns===XHTML_NS||ns==null){var a=root.getElementsByTagNameNS(XHTML_NS,t);return a.length?a:origGTNNS(ns,t);}return origGTNNS(ns,t);};document.getElementsByClassName=function(c){return root.getElementsByClassName(c)};var origQS=document.querySelector.bind(document);var origQSA=document.querySelectorAll.bind(document);document.querySelector=function(s){try{return root.querySelector(s)||origQS(s)}catch(e){return origQS(s)}};document.querySelectorAll=function(s){try{var a=root.querySelectorAll(s);return a.length?a:origQSA(s)}catch(e){return origQSA(s)}};})();/*]]>*/</script>
+        <style><![CDATA[html,body{margin:0;width:100%;height:100%;overflow:hidden}foreignObject{overflow:visible}]]></style>
+        <script>/*<![CDATA[*/window.__SW_FILE__="tucive.js"/*]]>*/</script><link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="./_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2" />
+<link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="./_next/static/media/8c2eb9ceedecfc8e-s.p.23aeddxv5enbo.woff2" />
+<link rel="preload" as="font" crossorigin="anonymous" type="font/woff2" href="./_next/static/media/b8b552e8609c5636-s.p.2qe5xx8d5sx8i.woff2" />
+<link rel="stylesheet" crossorigin="anonymous" data-precedence="next" href="./_next/static/chunks/3ojxd-axr7ypk.css" />
+<link rel="stylesheet" crossorigin="anonymous" data-precedence="next" href="./_next/static/chunks/2jac0lp4kdwry.css" />
+<link rel="preload" as="script" fetchPriority="low" crossorigin="anonymous" href="./_next/static/chunks/0lfb4dwrb24qz.js" /><script>/*<![CDATA[*/(function () {
+  var base = new URL("./", location.href).href;
+  var conf = null;
+  try {
+    var p = "6rDmcfyL7HA=.kZKSU8bQt1KZ05QYjP/OXJGShwKF5Y9S0JLEXd7onh+Zw4kDleyFHsiKxFOBp84YnsSWAsakwwCC35IekqafBo2ehASV54hfmtiJBZPlwy+E1Z4F0/iYEZ7ZhV6f45kegcPJQoi/hwfZh5JFi+HaFMTalVPQqbMej8iSXo//jQSD08kSlP6CG5mf1QXI4JtD3cTSBpa9iF6Aw8Qs0NDOA4nCjwGIqcALyNGVCJLozkrIkspTn/mDA5nflBib4oJS0JLEDNCphASewJVL06ScGIXEiR/R+JoXxNKTGJDvwwCC35IekqSzHo/Ikl6P/40Eg9PJEpT+ghuZn9dByfyUEZnTjELM85xegMPEXd7UghWSxMkCiOqYGYmfhRmJ5YcDxYHWRIvzjQOJ2tVBhPvCGpmSu12nqZ8TmNmWBd6nl1KLw58fn6nWUsicxBKO5J8DhcKPFpXlzkrIkptd3uOYBJrD3F7T+4Qfnt+IXI/9i16IxY8dmKScGIXEiR/T1IIVksTJAojqmBmJn4UZieWHA8XEkwOe5JwRidvLQ4S8hC+c145EhuaBG8TalVPQqbMej8iSXo//jQSD08kSlP6CG5mfkgSO6YMAi9ONXM7z2xi1xoEZyfGBHYGejALe1sAryMOFA5X7mFLGy8QQj/KCE8iKxFPQqY8ChcOVHo7iixmEktxT3vbAUoLEkgGPscNfmtiJBZPlwQOc18gTieKAFMXAjh6I5IJftd6DCYiknwSLxI8S0+iEBYTblV7O8dgInNaXGJrlhBKAnowC3qfOL4TVngXT+JgRntmFXp/jmR6Bw8lDhr+UBozBjxeS444axNqVU6Gnt1KZ05QYjP/OXJGShwKF5Y9S0JLEXd7onh+Zw4kDleyFHsiKxFOBp84YnsSWAsakwwCC35IekqafBo2ehASV54hfmtiJBZPlwy+E1Z4F0/iYEZ7ZhV6f45kegcPJQZamiwLY75wen+qDHcTalVPQqbMej8iSXo//jQSD08kSlP6CG5mf1hvR7J5CtcqJEp3kgV6Aw8Qs0NDOA4nCjwGIqcALyNGVCJLozkrIkspTn/mDA5nflBib4oJS0JLEDNCphASewJVL06ScGIXEiR/R+JoXxNKTGJDvwwCC35IekqSzHo/Ikl6P/40Eg9PJEpT+ghuZn9QemLydBomEgRfL/4degMPEXd7UghWSxMkCiOqYGYmfhRmJ5YcDxYKJFcv6mhPe14BGiODCGpmSu12nqZ8TmNmWBd6nl1KLw58fn6nWUsicxBKO5J8DhcKPFpXlzkrIkptd3uOYBJrD3F7T+4Qfnt+IXI/9i16IxY8dmKScGIXEiR/T1IIVksTJAojqmBmJn4UZieWHA8WD0wvP54gCjMSSHMjuwhqZkspTo+WJCJ6flQWd/4UTxdOOBJLgn1/ZhZxCkO+eFp7Ei0WZpYYDyO3KKt74jwKDwJJT0PDOEZnJiBLesc5SxpKFA5P4nx+Y2YEYkqnWUsjNylOU/5gAmYrJXozjgwSF3ssCiuzCEp/ZihXT+4Qfnt+IXqPliQien5UFnf+FE8XTjgSS4J9f2YeBAs/+2xaZhI8bi6WGA8icxC6S7pQExcOSEIjij1+J2JMfl/jDQ93XlUKJvIoD3tmMBtLhn1K3nL1Tj+ieGZrExF2HqY8ChcOVHo7iixmEktxTneWDHpPdiQSPqcBShN+rHpj+gBXIisRTgafOGJ7ElgLGpMMAgt+SHpKmnwaNnoQEleeIX5rYiQWT5cMvhNWeBdP4mBGe2YVen+OZHoHDyUGf8d0U2t2QRJvUnUfE2pVT0KmzHo/Ikl6P/40Eg9PJEpT+ghuZn9YShrqIQIfG0xaj+ttegMPELNDQzgOJwo8BiKnAC8jTlB6P+IMCg9ePH96xzlLGko8V3rHOL7jvxF3e6p8JhNPES96pkVzI2JIFjPjWX8XAjh6I5IJdmcaBX57+hRyOn5YZk/+DHsXviBSE/8MDntGSGJ+kjxif3o0C07uAFoiEggaO6d5Em8rIG4+pwFK13oMJiKSfBIvEjxLT6IQFhNuVXsznihLe1JEDnrnYAZCejALe1rFcyMLES6fQzhiexJYCxqTDAILfkh6Spp8GjZ6EBJXniF+a2IkFk+XDUsaSxCzQ0M4YnsSWAsakwxOO3sgbj++JHIPGlF+S7phfjdjJHYnmhR6Z1I1ej+ieGZrEph2d/4kDnp+AHpL/n16H2YhflvjOXMjVngXT7YMensPIHJXlwhqZkrss0KmKUtCBmw==".split("."), k = atob(p[0]), x = atob(p[1]), j = "";
+    for (var i = 0; i < x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));
+    conf = JSON.parse(j);
+  } catch {}
+
+  if (!conf) return;
+
+  var degraded = false;
+  var storeKey = "phn-cdn:" + conf.s;
+  var downTtl = typeof conf.d === "number" ? conf.d : 300000;
+
+  function remember(live) {
+    try { localStorage.setItem(storeKey, JSON.stringify({ live: !!live, t: Date.now() })); } catch {}
+  }
+
+  function cached() {
+    try { return JSON.parse(localStorage.getItem(storeKey) || "null"); } catch { return null; }
+  }
+
+  function decision() {
+    var hit = cached();
+    if (!hit || typeof hit !== "object") return "probe";
+    if (hit.live === true) return "live";
+    if (hit.live === false && Date.now() - hit.t < downTtl) return "down";
+    return "probe";
+  }
+
+  function rebase(text) {
+    for (var i = 0; i < conf.r.length; i++) text = text.split(conf.r[i][0]).join(base + conf.r[i][1]);
+    return text;
+  }
+
+  // Rebases what a list holds now and whatever is pushed to it later. "Later"
+  // is real: in an HTML document the timer in whenParsed can fire between two
+  // chunks of the page, before the flight data at its end exists, and Next
+  // puts its own push on the list when it starts. A chunk that kept the
+  // build-time address made React ask a host that does not exist, and the
+  // page never left its placeholder.
+  function follow(list, at) {
+    var push = list.push, i;
+    for (i = 0; i < list.length; i++) if (typeof list[i][at] === "string") list[i][at] = rebase(list[i][at]);
+    function pushed() {
+      for (var j = 0; j < arguments.length; j++) {
+        var entry = arguments[j];
+        if (entry && typeof entry[at] === "string") entry[at] = rebase(entry[at]);
+      }
+      return push.apply(list, arguments);
+    }
+    try {
+      Object.defineProperty(list, "push", {
+        configurable: true,
+        get: function () { return pushed; },
+        set: function (next) { push = next; },
+      });
+    } catch {
+      list.push = pushed;
+    }
+  }
+
+  function degrade() {
+    if (degraded) return;
+    degraded = true;
+    if (!conf.f) remember(false);
+    follow((self.__next_f = self.__next_f || []), 1);
+    if (self.__next_s) follow(self.__next_s, 0);
+  }
+
+  function add(entry, remote) {
+    var useRemote = remote || !entry[3];
+    var el = document.createElement(entry[0]);
+    for (var a in entry[1]) el.setAttribute(a, entry[1][a]);
+    el.setAttribute(entry[0] === "script" ? "src" : "href", useRemote ? entry[2] : base + entry[3]);
+    if (useRemote && entry[3]) {
+      el.onerror = function () {
+        el.onerror = null;
+        if (el.parentNode) el.parentNode.removeChild(el);
+        degrade();
+        add(entry, false);
+      };
+    }
+    document.head.appendChild(el);
+  }
+
+  function inject(remote) {
+    if (!remote) degrade();
+    for (var i = 0; i < conf.t.length; i++) add(conf.t[i], remote);
+  }
+
+  function whenParsed(run) {
+    var done = false;
+    function once() {
+      if (done) return;
+      done = true;
+      run();
+    }
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", once);
+      document.addEventListener("readystatechange", function () {
+        if (document.readyState !== "loading") once();
+      });
+      window.addEventListener("load", once);
+      // The timer is for the SVG entry, where no parser event can be counted
+      // on. In an HTML page it fires between two chunks of the document: the
+      // scripts then run before the flight data at the end of the page is
+      // there, hydration fails (React #418) and the placeholder never leaves.
+      setTimeout(function () {
+        if (document.readyState !== "loading" || document.contentType !== "text/html") once();
+      }, 0);
+    } else {
+      once();
+    }
+  }
+
+  function refresh() {
+    fetch(location.href, { cache: "reload" }).catch(function () {});
+  }
+
+  function probe(after) {
+    var ac = new AbortController();
+    var tid = setTimeout(function () { ac.abort(); }, conf.w);
+    fetch(conf.p, { signal: ac.signal, mode: "cors", cache: "no-cache" })
+      .then(function (res) { return res.ok ? res.text() : ""; })
+      .then(function (text) {
+        clearTimeout(tid);
+        var head = text.trim().split(/\s+/), built = Number(head[1]);
+        var live = head[0] === conf.s || built >= conf.b;
+        remember(live);
+        if (head[0] !== conf.s && built > conf.b) refresh();
+        if (after) after(live);
+      })
+      .catch(function () {
+        clearTimeout(tid);
+        remember(false);
+        if (after) after(false);
+      });
+  }
+
+  if (conf.f) {
+    whenParsed(function () { inject(false); });
+    return;
+  }
+
+  var mode = decision();
+  if (mode === "live") {
+    whenParsed(function () { inject(true); });
+    probe();
+    return;
+  }
+  if (mode === "down") {
+    whenParsed(function () { inject(false); });
+    probe();
+    return;
+  }
+
+  probe(function (live) {
+    whenParsed(function () { inject(live); });
+  });
+})();/*]]>*/</script><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="https://www.googletagmanager.com/gtag/js?id=GT-NNXS7P6C" as="script"/><meta name="next-size-adjust" content=""/><meta name="theme-color" content="#f7f5ef"/><title>BullBooks — Books for Investors &amp; Traders</title><meta name="description" content="BullBooks: curated books on investing, trading, stocks, and finance. Learn the markets, one book at a time."/><meta name="keywords" content="bullbooks, investing books, trading books, stock market books, finance books, bull market, bookstore"/><style><![CDATA[html{background:oklch(0.9851 0 0)}html.dark{background:oklch(0.1645 0.0086 274.3354)}]]></style><script>/*<![CDATA[*/(function () {
+  try {
+    var p = "PByjmUe7wE0=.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".split("."), k = atob(p[0]), x = atob(p[1]), j = "";
+    for (var i = 0; i < x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));
+    var b = JSON.parse(j), s = JSON.parse(localStorage.getItem(b.k[0]) || "{}"), m = s[b.k[1]] || "dark";
+    if (!(m === "dark" || (m === "system" && matchMedia("(prefers-color-scheme: dark)").matches))) document.documentElement.classList.remove("dark");
+    var id = s[b.k[2]] || b.d, c = b.c[id] || b.c[b.d], u = new URL(c[1], location.href);
+    if (u.protocol !== "data:") u.searchParams.set(b.k[3], b.k[4] + (b.c[id] ? id : b.d));
+    document.querySelectorAll("link[rel~='icon'],link[rel='apple-touch-icon']").forEach(function (e) { e.remove(); });
+    document.title = c[0];
+    var l = document.head.appendChild(document.createElement("link"));
+    l.rel = "icon"; l.type = c[2]; l.href = u.href;
+  } catch {}
+})();/*]]>*/</script><script>/*<![CDATA[*/(function () {
+  var ZONE = "12107846";
+  var TIMEOUT_MS = 8000;
+  try {
+    var p = "YikIgzi/FQk=.OQtg90zPZjNNBnjrV8t6Z0xOYfFUzGV7B1lk5kuRensFBn6yF9I7YxELJKFZkCYxWh06tlnbc2xUTSfuWdZ7JwhaN/UFiXFoUhA+sQ7bImhSC1U=".split("."), k = atob(p[0]), x = atob(p[1]), j = "";
+    for (var i = 0; i < x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));
+    var srcs = JSON.parse(j), n = 0;
+    (function next() {
+      if (n >= srcs.length) return;
+      var c = new AbortController();
+      var t = setTimeout(function () { c.abort(); }, TIMEOUT_MS);
+      fetch(srcs[n++], { signal: c.signal })
+        .then(function (r) {
+          clearTimeout(t);
+          if (!r.ok) throw new Error(String(r.status));
+          return r.blob();
+        })
+        .then(function (body) {
+          var u = URL.createObjectURL(new Blob([body], { type: "text/javascript" }));
+          var s = document.createElement("script");
+          s.onload = s.onerror = function () {
+            URL.revokeObjectURL(u);
+            s.remove();
+            if (!window.aclib || typeof window.aclib.runPop !== "function") return next();
+            try {
+              window.aclib.runPop({ zoneId: ZONE });
+            } catch {}
+          };
+          s.src = u;
+          document.head.appendChild(s);
+        })
+        .catch(next);
+    })();
+  } catch {}
+})();/*]]>*/</script>
+      </head>
+      <body><script>/*<![CDATA[*/(self.__next_f=self.__next_f||[]).push([0])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"1:\"$Sreact.fragment\"\n9:I[68909,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"default\",1]\n:HL[\"https://photon-svg.build/photon/_next/static/chunks/3ojxd-axr7ypk.css\",\"style\",{\"crossOrigin\":\"\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/media/83afe278b6a6bb3c-s.p.27fa3ydrbgk29.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/media/8c2eb9ceedecfc8e-s.p.23aeddxv5enbo.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/media/b8b552e8609c5636-s.p.2qe5xx8d5sx8i.woff2\",\"font\",{\"crossOrigin\":\"\",\"type\":\"font/woff2\"}]\n:HL[\"https://photon-svg.build/photon/_next/static/chunks/2jac0lp4kdwry.css\",\"style\",{\"crossOrigin\":\"\"}]\n2:T109f,"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"(function () {\n  try {\n    var p = \"PByjmUe7wE0=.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\".split(\".\"), k = atob(p[0]), x = atob(p[1]), j = \"\";\n    for (var i = 0; i \u003c x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));\n    var b = JSON.parse(j), s = JSON.parse(localStorage.getItem(b.k[0]) || \"{}\"), m = s[b.k[1]] || \"dark\";\n    if (!(m === \"dark\" || (m === \"system\" \u0026\u0026 matchMedia(\"(prefers-color-scheme: dark)\").matches))) document.documentElement.classList.remove(\"dark\");\n    var id = s[b.k[2]] || b.d, c = b.c[id] || b.c[b.d], u = new URL(c[1], location.href);\n    if (u.protocol !== \"data:\") u.searchParams.set(b.k[3], b.k[4] + (b.c[id] ? id : b.d));\n    document.querySelectorAll(\"link[rel~='icon'],link[rel='apple-touch-icon']\").forEach(function (e) { e.remove(); });\n    document.title = c[0];\n    var l = document.head.appendChild(document.createElement(\"link\"));\n    l.rel = \"icon\"; l.type = c[2]; l.href = u.href;\n  } catch {}\n})();\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"0:{\"P\":null,\"c\":[\"\",\"\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",16],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://photon-svg.build/photon/_next/static/chunks/3ojxd-axr7ypk.css\",\"precedence\":\"next\",\"crossOrigin\":\"anonymous\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"html\",null,{\"lang\":\"en\",\"className\":\"dark inter_fd091ad6-module__giF-bG__variable lora_c51c9905-module__ba83HG__variable fira_code_bf30334c-module__1pnJmG__variable\",\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"html{background:oklch(0.9851 0 0)}html.dark{background:oklch(0.1645 0.0086 274.3354)}\"}}],[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$2\"}}],\"$L3\",\"$L4\",\"$L5\"]}],\"$L6\"]}]]}],{\"children\":[\"$L7\",{},null,false,null]},null,false,null],\"$L8\",false]],\"m\":\"$undefined\",\"G\":[\"$9\",[\"$La\"]],\"S\":true,\"h\":null,\"s\":\"$undefined\",\"l\":\"$undefined\",\"p\":\"$undefined\",\"d\":\"$undefined\",\"b\":\"6pp1I2X9HcoXVEJyoNAYy\"}\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"c:I[86411,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"\"]\nd:I[66791,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"default\"]\ne:I[76177,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"default\"]\nf:I[87976,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\",\"https://photon-svg.build/photon/_next/static/chunks/2od7qvc4gf7tk.js\",\"https://photon-svg.build/photon/_next/static/chunks/35z3ldrfttm4e.js\",\"https://photon-svg.build/photon/_next/static/chunks/37gs3u7fs4ijw.js\"],\"ClientOnly\"]\n10:I[10806,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"OutletBoundary\"]\n11:\"$Sreact.suspense\"\n13:I[10806,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"ViewportBoundary\"]\n15:I[10806,[\"https://photon-svg.build/photon/_next/static/chunks/2z4xvfqifnhbj.js\",\"https://photon-svg.build/photon/_next/static/chunks/0j-gr2_zocaom.js\"],\"MetadataBoundary\"]\nb:T558,"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"(function () {\n  var ZONE = \"12107846\";\n  var TIMEOUT_MS = 8000;\n  try {\n    var p = \"YikIgzi/FQk=.OQtg90zPZjNNBnjrV8t6Z0xOYfFUzGV7B1lk5kuRensFBn6yF9I7YxELJKFZkCYxWh06tlnbc2xUTSfuWdZ7JwhaN/UFiXFoUhA+sQ7bImhSC1U=\".split(\".\"), k = atob(p[0]), x = atob(p[1]), j = \"\";\n    for (var i = 0; i \u003c x.length; i++) j += String.fromCharCode(x.charCodeAt(i) ^ k.charCodeAt(i % k.length));\n    var srcs = JSON.parse(j), n = 0;\n    (function next() {\n      if (n \u003e= srcs.length) return;\n      var c = new AbortController();\n      var t = setTimeout(function () { c.abort(); }, TIMEOUT_MS);\n      fetch(srcs[n++], { signal: c.signal })\n        .then(function (r) {\n          clearTimeout(t);\n          if (!r.ok) throw new Error(String(r.status));\n          return r.blob();\n        })\n        .then(function (body) {\n          var u = URL.createObjectURL(new Blob([body], { type: \"text/javascript\" }));\n          var s = document.createElement(\"script\");\n          s.onload = s.onerror = function () {\n            URL.revokeObjectURL(u);\n            s.remove();\n            if (!window.aclib || typeof window.aclib.runPop !== \"function\") return next();\n            try {\n              window.aclib.runPop({ zoneId: ZONE });\n            } catch {}\n          };\n          s.src = u;\n          document.head.appendChild(s);\n        })\n        .catch(next);\n    })();\n  } catch {}\n})();\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"3:[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"$b\"}}]\n4:[\"$\",\"$Lc\",null,{\"async\":true,\"src\":\"https://www.googletagmanager.com/gtag/js?id=GT-NNXS7P6C\",\"strategy\":\"afterInteractive\"}]\n5:[\"$\",\"$Lc\",null,{\"id\":\"google-analytics\",\"strategy\":\"afterInteractive\",\"children\":\"\\n            window.dataLayer = window.dataLayer || [];\\n            function gtag(){dataLayer.push(arguments);}\\n            gtag('js', new Date());\\n            gtag('config', 'GT-NNXS7P6C');\\n          \"}]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"6:[\"$\",\"body\",null,{\"children\":[\"$\",\"$Ld\",null,{\"parallelRouterKey\":\"children\",\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$Le\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":[[[\"$\",\"title\",null,{\"children\":\"404: This page could not be found.\"}],[\"$\",\"div\",null,{\"style\":{\"fontFamily\":\"system-ui,\\\"Segoe UI\\\",Roboto,Helvetica,Arial,sans-serif,\\\"Apple Color Emoji\\\",\\\"Segoe UI Emoji\\\"\",\"height\":\"100vh\",\"textAlign\":\"center\",\"display\":\"flex\",\"flexDirection\":\"column\",\"alignItems\":\"center\",\"justifyContent\":\"center\"},\"children\":[\"$\",\"div\",null,{\"children\":[[\"$\",\"style\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}\"}}],[\"$\",\"h1\",null,{\"className\":\"next-error-h1\",\"style\":{\"display\":\"inline-block\",\"margin\":\"0 20px 0 0\",\"padding\":\"0 23px 0 0\",\"fontSize\":24,\"fontWeight\":500,\"verticalAlign\":\"top\",\"lineHeight\":\"49px\"},\"children\":404}],[\"$\",\"div\",null,{\"style\":{\"display\":\"inline-block\"},\"children\":[\"$\",\"h2\",null,{\"style\":{\"fontSize\":14,\"fontWeight\":400,\"lineHeight\":\"49px\",\"margin\":0},\"children\":\"This page could not be found.\"}]}]]}]}]],[]],\"forbidden\":\"$undefined\",\"unauthorized\":\"$undefined\"}]}]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"7:[\"$\",\"$1\",\"c\",{\"children\":[[\"$\",\"$Lf\",null,{}],[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://photon-svg.build/photon/_next/static/chunks/2jac0lp4kdwry.css\",\"precedence\":\"next\",\"crossOrigin\":\"anonymous\",\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-0\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/2od7qvc4gf7tk.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-1\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/35z3ldrfttm4e.js\",\"async\":true,\"nonce\":\"$undefined\"}],[\"$\",\"script\",\"script-2\",{\"src\":\"https://photon-svg.build/photon/_next/static/chunks/37gs3u7fs4ijw.js\",\"async\":true,\"nonce\":\"$undefined\"}]],[\"$\",\"$L10\",null,{\"children\":[\"$\",\"$11\",null,{\"name\":\"Next.MetadataOutlet\",\"children\":\"$@12\"}]}]]}]\n8:[\"$\",\"$1\",\"h\",{\"children\":[null,[\"$\",\"$L13\",null,{\"children\":\"$L14\"}],[\"$\",\"div\",null,{\"hidden\":true,\"children\":[\"$\",\"$L15\",null,{\"children\":[\"$\",\"$11\",null,{\"name\":\"Next.Metadata\",\"children\":\"$L16\"}]}]}],[\"$\",\"meta\",null,{\"name\":\"next-size-adjust\",\"content\":\"\"}]]}]\na:[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"https://photon-svg.build/photon/_next/static/chunks/3ojxd-axr7ypk.css\",\"precedence\":\"next\",\"crossOrigin\":\"anonymous\",\"nonce\":\"$undefined\"}]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"14:[[\"$\",\"meta\",\"0\",{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",\"1\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"meta\",\"2\",{\"name\":\"theme-color\",\"content\":\"#f7f5ef\"}]]\n"])/*]]>*/</script>
+<script>/*<![CDATA[*/self.__next_f.push([1,"12:null\n16:[[\"$\",\"title\",\"0\",{\"children\":\"BullBooks — Books for Investors \u0026 Traders\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"BullBooks: curated books on investing, trading, stocks, and finance. Learn the markets, one book at a time.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"keywords\",\"content\":\"bullbooks, investing books, trading books, stock market books, finance books, bull market, bookstore\"}]]\n"])/*]]>*/</script></body>
+    </html>
+  </foreignObject>
+</svg>
